@@ -1,0 +1,34 @@
+ratelimit:
+  endpoints:
+    name-endpoint:
+      method: GET
+      path-pattern: /name
+      max-block-requests: 3
+      block-duration-seconds: 30
+
+server:
+  error:
+    include-exception: true
+    include-message: always
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include:
+        - info
+        - caches
+        - health
+        - metrics
+
+spring:
+  main:
+    banner-mode: off
+  thymeleaf:
+    check-template: false
+  cache:
+    type: caffeine
+    cache-names:
+    - rateLimitCache
+    caffeine:
+      spec: recordStats,initialCapacity=100,maximumSize=100000,expireAfterWrite=30m,expireAfterAccess=30m

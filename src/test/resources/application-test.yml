@@ -1,0 +1,11 @@
+ratelimit:
+  endpoints:
+    name-endpoint:
+      method: GET
+      path-pattern: /name
+      max-block-requests: 30
+      block-duration-seconds: 3
+
+spring:
+  cache:
+    type: simple
