@@ -1,5 +1,5 @@
 # RATE LIMIT
-Projeto desenvolvido utilizando:
+Aplicação de exemplo de bloqueio de múltiplas requisições. Projeto desenvolvido utilizando:
 - **[Spring Boot](https://spring.io/projects/spring-boot)**
 - **[Spring Cache](https://docs.spring.io/spring-boot/reference/io/caching.html)**
 - **[Spring Actuator](https://docs.spring.io/spring-boot/reference/actuator/index.html)**
@@ -30,6 +30,3 @@ Projeto desenvolvido utilizando:
   ./gradlew bootRunDev
 ```
 - Acesse o swagger do projeto em http://localhost:8080/swagger-ui.html.
-
-# Descrição
-Aplicação de exemplo de bloqueio de múltiplas requisições.
